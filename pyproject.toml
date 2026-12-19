@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "site-audit"
+version = "0.1.0"
+description = "Passive website security check that produces a graded, client-ready report"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["security", "audit", "website", "headers", "tls", "wordpress", "spf", "dmarc"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+site-audit = "site_audit.cli:main"
+
+[tool.setuptools]
+packages = ["site_audit"]
