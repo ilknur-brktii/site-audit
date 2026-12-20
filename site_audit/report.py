@@ -75,7 +75,7 @@ h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:36px 0 12px}.muted{col
 .finding h3{margin:0 0 6px;font-size:16px}.tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-right:8px}
 .finding p{margin:6px 0}.fix{background:var(--bg);border-radius:4px;padding:8px 12px}
 code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
-ul.passed{columns:2;padding-left:18px}ul.passed li{margin:3px 0}
+ul.passed{columns:2;padding-left:0;list-style:none}ul.passed li{margin:3px 0}
 footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;font-size:12.5px;color:var(--muted)}
 @media print{.wrap{padding:0}a{color:inherit;text-decoration:none}h2{break-after:avoid}}
 """
